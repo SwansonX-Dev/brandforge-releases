@@ -7,7 +7,7 @@ Windows installers for BrandForge Studio, the desktop vector and brand identity 
 - Image to SVG tracing, done locally
 - AI assistance is optional and off by default; bring your own API keys if you turn it on
 
-Beta notes: the installer is not code-signed yet, so Windows SmartScreen will warn on first run (More info, then Run anyway). Everything works offline; nothing phones home.
+Beta notes: since 1.7.1 the installer is signed by SwansonX LLC. The signature is new, so Windows SmartScreen may still warn on first run (More info, then Run anyway). Everything works offline; nothing phones home.
 
 Project page: https://works.swansonx.com/p/brandforge
 Try the touch-first web editor: https://swansonx-brandforge.vercel.app
